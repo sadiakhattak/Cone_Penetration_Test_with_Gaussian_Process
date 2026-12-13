@@ -1,16 +1,16 @@
-Title: Gaussian Process Model for the Cone Penetration Test (CPT): 
-Summary: It is a project for predicting the cone resistance (qc) and uncertainty of that prediction. By cone resistence it means what resistance in qc will the cone meet against the soil between known CPTs.
-It is also compared with KNN model.
+Gaussian Process Model for the Cone Penetration Test (CPT)
+It is a project for predicting the cone resistance (qc) and the uncertainty of that prediction. By cone resistance, it means what resistance in qc will the cone meet against the soil between known CPTs.
+It is also compared with a KNN model.
 
 Motivation: This project helps in prediction and finding the data for places where actual physical digging or testing is quite expensive.
 
-Data: Data was obtained from Dutch BRO public API with 49019 measurements for 40 CPTs.
+Data: Data was obtained from the Dutch BRO public API with 49019 measurements for 40 CPTs.
 
 Some Facts: log10 was used since data for qc was right skewed. 
 8 CPTs were hidden as they were later used for testing data.
 Training readings were averaged into 0.5 m slices so the GP runs quickly.
 
-How to Run the File: The Gaussian_Process_for_cPT is the main file and all code is in it run the cells.
+How to Run the File: The Gaussian_Process_for_cPT is the main file and all code is in it, run the cells.
 
 Results:
 Gaussian Process Model
